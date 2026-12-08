@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ori Voice Editor Flow"
+  short_description: "原声教程剪辑、字幕、两轮审核、缩略图文案和授权上传流程"
+  default_prompt: "请使用 $ori-voice-editor-flow 处理这支原声教程，剪辑和发布素材分别交我审核，确认后再上传。"
