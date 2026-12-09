@@ -1,6 +1,6 @@
 ---
 name: ori-voice-editor-flow
-description: "Edit Chinese screen-recorded tutorials with the creator's original voice, synchronized SRT and click indicators; prepare YouTube thumbnails and metadata after edit review, then upload only after packaging review and authorization. Use for original-voice tutorial production, not script-only TTS or multi-scene creative films."
+description: "Edit Chinese screen-recorded tutorials with the creator's original voice, synchronized SRT, yellow keyword highlights, step prompts and click indicators; prepare YouTube thumbnails and metadata after edit review, then upload only after packaging review and authorization. Use for original-voice tutorial production, not script-only TTS or multi-scene creative films."
 ---
 
 # Ori Voice Editor Flow
@@ -23,9 +23,9 @@ description: "Edit Chinese screen-recorded tutorials with the creator's original
 - 不因 ASR 错字或觉得讲稿不够工整，就擅自换成 Qwen3-TTS、重新配音或改写成朗读稿。原声无法使用时先说明缺失的部分。
 - 逐步核对语音和屏幕操作。剪短静音也要保留关键点击、确认和结果；不能只凭静音检测整段删除画面。
 - 手机教程可沿用简洁的 16:9、1080p、30fps 风格：录屏居中、等比缩放、圆角和适度阴影，背景符合实际 iOS/Android 平台。桌面录屏按自身布局处理，不强加手机外壳。
-- 默认保持视频背景左右两侧干净，不添加标题、字幕或步骤说明等文字；只有用户明确要求时才添加侧边文字。
+- 默认加入精选重点文字：白字说明搭配黄色关键词；关键操作使用深色圆角提示块和黄色边框，突出当前步骤。按原声与实际画面同步呈现，优先放在录屏左侧留白处，避开录屏、按钮和点击指示。用户当次要求无字或其他样式时按其要求调整。
 - 重要点击处添加克制的空心圆或箭头，按实际帧核对目标；不要遮住按钮文字。隐藏联系人、私人相簿、金融或位置等与教程无关的信息。
-- 输出独立 UTF-8 SRT，修正应用名、网址和明显识别错误，保留原声语意。默认不添加底部烧录字幕条、不另加背景音乐；用户要求时除外。
+- 输出独立 UTF-8 SRT，修正应用名、网址和明显识别错误，保留原声语意。重点文字与完整字幕分开；默认不将整段 SRT 烧录成底部字幕条，不另加背景音乐；用户要求时除外。
 - 对将加入画面或文案的操作说明，结合本次录屏核对；涉及变化中的功能、条件或版本时查当前官方来源。不把第三方网站包装成官方功能，也不扩展成未演示的平台教程。
 - 做技术检查，并检查开场、关键点击、隐私转场、成功结果和结尾。机械检查通过不等于已完成视觉或听感检查。
 
